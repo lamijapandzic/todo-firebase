@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moja To-Do Lista</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.0.0/firebase-database-compat.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Moja To-Do Lista</h1>
+        </header>
+
+        <div id="app-section" class="app-section">
+            <div class="add-task-section">
+                <input type="text" id="task-input" placeholder="Dodaj novi zadatak..." maxlength="100">
+                <button id="add-task-btn" class="btn btn-add">Dodaj</button>
+            </div>
+
+            <div class="filter-section">
+                <button class="filter-btn active" data-filter="all">Svi</button>
+                <button class="filter-btn" data-filter="active">Aktivni</button>
+                <button class="filter-btn" data-filter="completed">Završeni</button>
+            </div>
+
+            <div class="tasks-container">
+                <ul id="tasks-list" class="tasks-list">
+                </ul>
+                <div id="empty-state" class="empty-state">
+                    <p>Nema zadataka. Dodajte novi zadatak!</p>
+                </div>
+            </div>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Ukupno:</span>
+                    <span id="total-count" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Aktivni:</span>
+                    <span id="active-count" class="stat-value">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Završeni:</span>
+                    <span id="completed-count" class="stat-value">0</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="firebase-config.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,152 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #e8e8e8;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: white;
+    border: 2px solid #000;
+}
+
+header {
+    background: #4a90e2;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 24px;
+    margin: 0;
+}
+
+.app-section {
+    padding: 20px;
+}
+
+.add-task-section {
+    margin-bottom: 20px;
+}
+
+#task-input {
+    width: 70%;
+    padding: 10px;
+    border: 2px solid #4a90e2;
+    font-size: 14px;
+}
+
+#task-input:focus {
+    outline: none;
+}
+
+.filter-section {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.filter-btn {
+    padding: 8px 15px;
+    border: 1px solid #000;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 0 5px;
+}
+
+.filter-btn.active {
+    background: #4a90e2;
+    color: white;
+    border: 1px solid #4a90e2;
+}
+
+.tasks-container {
+    margin-bottom: 20px;
+}
+
+.tasks-list {
+    list-style: none;
+    padding: 0;
+}
+
+.task-item {
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    background: #f9f9f9;
+}
+
+.task-item.completed .task-text {
+    text-decoration: line-through;
+}
+
+.task-checkbox {
+    margin-right: 10px;
+}
+
+.task-text {
+    font-size: 14px;
+}
+
+.task-actions {
+    float: right;
+}
+
+.btn {
+    padding: 8px 15px;
+    border: 1px solid #000;
+    background: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-add {
+    background: #5cb85c;
+    color: white;
+    padding: 10px 20px;
+    border: 1px solid #5cb85c;
+}
+
+.btn-delete {
+    background: #d9534f;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+    border: 1px solid #d9534f;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+.empty-state.hidden {
+    display: none;
+}
+
+.stats {
+    padding: 15px;
+    background: #f0f0f0;
+    border-top: 2px solid #4a90e2;
+    text-align: center;
+}
+
+.stat-item {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #666;
+}
+
+.stat-value {
+    font-size: 18px;
+    font-weight: bold;
+    color: #4a90e2;
+}
+
